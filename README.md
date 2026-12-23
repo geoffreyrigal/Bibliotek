@@ -20,8 +20,7 @@ La SAÉ comprenait aussi l'installation d'une machine virtuelle Debian et la cr�
 │   ├── demande.bash          Emprunter un livre
 │   ├── rend.bash             Rendre un livre
 │   ├── rappel.bash           Lister les emprunts en retard
-│   ├── comptemps.bash        Comparer une date à la date courante
-│   └── retirer.bash          Vide (non implémenté)
+│   └── comptemps.bash        Comparer une date à la date courante
 ├── Sujet/                    Sujet de la SAÉ (4 pages)
 └── SAES103_G2B_DAR_RIG.pdf   Rapport
 ```
@@ -89,4 +88,3 @@ Les numéros sont attribués automatiquement.
 - **Homonymes** : les adhérents sont identifiés par leur seul nom de famille, et les livres par leur seul titre.
 - **Codes de retour** : `demande.bash` et `rend.bash` renvoient `0` même si l'adhérent, le livre ou l'emprunt est introuvable.
 - **Performances** : les fichiers sont parcourus ligne par ligne, ce qui devient lent sur de gros volumes.
-- **Suppression** : `retirer.bash` n'est pas implémenté.
